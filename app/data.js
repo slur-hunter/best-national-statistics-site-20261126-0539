@@ -90,13 +90,13 @@ export const PROVINCES = [
   { name: 'West Sumatra', island: 'Sumatra', pop: 6.0 },
   { name: 'West Kalimantan', island: 'Kalimantan', pop: 5.9 },
   { name: 'Aceh', island: 'Sumatra', pop: 5.6 },
+  { name: 'West Nusa Tenggara', island: 'Bali & Nusa Tenggara', pop: 5.6 },
   { name: 'South Kalimantan', island: 'Kalimantan', pop: 4.4 },
   { name: 'Bali', island: 'Bali & Nusa Tenggara', pop: 4.4 },
   { name: 'East Kalimantan', island: 'Kalimantan', pop: 4.0 },
   { name: 'Yogyakarta', island: 'Java', pop: 3.8 },
   { name: 'Central Sulawesi', island: 'Sulawesi', pop: 3.1 },
   { name: 'North Sulawesi', island: 'Sulawesi', pop: 2.7 },
-  { name: 'West Nusa Tenggara', island: 'Bali & Nusa Tenggara', pop: 5.6 },
 ];
 
 export const HEALTH = [
